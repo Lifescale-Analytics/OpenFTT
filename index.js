@@ -1442,7 +1442,7 @@ var toggle = new BasemapToggle({
 
 var scaleBar = new ScaleBar({
   view: view,
-  unit: "non-metric",
+  unit: "imperial",
   style: "line",
 });
 
